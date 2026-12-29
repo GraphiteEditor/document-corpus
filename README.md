@@ -2,7 +2,7 @@
 
 Documents and the images they must render, for `cargo run regression check` in the Graphite repository.
 
-To add documents, put `.gsd` files in `ingest/` and run this from a Graphite checkout:
+To add documents, put `.graphite` files in `ingest/` and run this from a Graphite checkout:
 
 ```sh
 cargo run regression --corpus <this directory> ingest
